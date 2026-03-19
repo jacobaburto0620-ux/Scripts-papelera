@@ -1,0 +1,3 @@
+#!/bin/bash
+mv $HOME/papelera/$1 ./
+echo "Tu archivo ha sido recuperado"
